@@ -3,16 +3,16 @@ import RippleButton from "@/components/RippleButton";
 import siteData from "@/data/siteData.json";
 
 export const metadata = {
-  title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+  title: "Tentang Kami | MEALIT - Makan Sehat, Budget Tetap Irit",
   description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
   openGraph: {
-    title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+    title: "Tentang Kami | MEALIT - Makan Sehat, Budget Tetap Irit",
     description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+    title: "Tentang Kami | MEALIT - Makan Sehat, Budget Tetap Irit",
     description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
   }
 };
@@ -27,7 +27,7 @@ export default function About() {
         <div className="absolute inset-0 z-0">
           <img
             className="w-full h-full object-cover opacity-15 scale-105"
-            alt="Fresh green vegetables"
+            alt="Sayuran hijau segar"
             src={hero.image}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-surface to-surface"></div>
@@ -76,7 +76,7 @@ export default function About() {
           <div className="md:col-span-5 rounded-[32px] overflow-hidden min-h-[300px] shadow-sm border border-surface-container-low">
             <img
               className="w-full h-full object-cover"
-              alt="Two people preparing healthy food"
+              alt="Dua orang menyiapkan makanan sehat"
               src={story.image}
             />
           </div>
@@ -148,7 +148,7 @@ export default function About() {
             <div className="aspect-[4/3] w-full max-w-[450px] rounded-[32px] overflow-hidden shadow-2xl rotate-3 border-4 border-white/10">
               <img
                 className="w-full h-full object-cover"
-                alt="Colorful meal prep containers"
+                alt="Wadah persiapan makanan berwarna-warni"
                 src={impact.image}
               />
             </div>
@@ -172,7 +172,7 @@ export default function About() {
               <div className="aspect-[4/5] rounded-[24px] overflow-hidden relative shadow-md">
                 <img
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  alt={`${member.name} portrait`}
+                  alt={`Potret ${member.name}`}
                   src={member.image}
                 />
                 <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent">

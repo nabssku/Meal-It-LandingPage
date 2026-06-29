@@ -2,7 +2,7 @@
   "global": {
     "metadata": {
       "title": "MEALIT - Makan Sehat, Budget Tetap Irit",
-      "description": "Smart meal planning for busy professionals and students. Optimize your nutrition and budget with our AI-powered planner.",
+      "description": "Perencanaan makan cerdas untuk profesional sibuk dan mahasiswa. Optimalkan nutrisi dan anggaran Anda dengan perencana bertenaga AI kami.",
       "keywords": [
         "meal planner",
         "makan sehat",
@@ -12,29 +12,29 @@
         "mealit",
         "indonesia"
       ],
-      "author": "MEALIT Team",
+      "author": "Tim MEALIT",
       "siteUrl": "https://mealit.id"
     },
     "header": {
       "logoText": "MEALIT",
       "navLinks": [
         {
-          "name": "Home",
+          "name": "Beranda",
           "href": "/"
         },
         {
-          "name": "About Us",
+          "name": "Tentang Kami",
           "href": "/about"
         },
         {
-          "name": "Help & FAQ",
+          "name": "Bantuan & FAQ",
           "href": "/faq"
         }
       ],
       "actions": {
         "loginText": "Log In",
         "loginHref": "https://meal-it-id.vercel.app",
-        "ctaText": "Get Started",
+        "ctaText": "Mulai Sekarang",
         "ctaHref": "https://meal-it-id.vercel.app"
       }
     },
@@ -42,7 +42,7 @@
       "description": "Solusi cerdas makan sehat tanpa pusing budget. Temukan rencana makan terbaik untuk gaya hidup Anda.",
       "productLinks": [
         {
-          "name": "Planner",
+          "name": "Perencana Makan",
           "href": "#"
         },
         {
@@ -50,21 +50,21 @@
           "href": "#"
         },
         {
-          "name": "Nutri-Wallet",
+          "name": "Dompet Nutrisi",
           "href": "#"
         }
       ],
       "companyLinks": [
         {
-          "name": "About Us",
+          "name": "Tentang Kami",
           "href": "/about"
         },
         {
-          "name": "Partners",
+          "name": "Mitra",
           "href": "#"
         },
         {
-          "name": "Careers",
+          "name": "Karir",
           "href": "#"
         }
       ],
@@ -84,11 +84,11 @@
       ],
       "legalLinks": [
         {
-          "name": "Privacy Policy",
+          "name": "Kebijakan Privasi",
           "href": "#"
         },
         {
-          "name": "Terms of Service",
+          "name": "Syarat & Ketentuan",
           "href": "#"
         }
       ]
@@ -96,28 +96,29 @@
   },
   "home": {
     "hero": {
-      "badge": "#1 Smart Meal Assistant",
+      "badge": "#1 Asisten Makan Pintar",
       "title": "Makan Sehat, ",
       "accentTitle": "Budget Tetap Irit",
-      "description": "Smart meal planning for busy professionals and students. Optimize your nutrition and budget with our AI-powered planner.",
+      "description": "Perencanaan makan cerdas untuk profesional sibuk dan mahasiswa. Optimalkan nutrisi dan anggaran Anda dengan perencana bertenaga AI kami.",
       "ctaText": "Mulai Sekarang",
+      "ctaHref": "https://meal-it-id.vercel.app",
       "secondaryCtaText": "Pelajari Lebih Lanjut",
       "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCrOTXC1Wqpulzu51mTQYYtL7pOC7cpNsjZiCDdV8jNJMnPBVzCp-0oAxrRDnw01rG5Y7L6wmvzgR2SJGKUWUGgPno_kbqTS0f3kq1hz5wrRS4PLOnsEL0Sn1I4-8a5qfA_nt-xDBbLo7dc00NvXku155MxrQ-UNeNyO0Q4Et9sRT0u3M7MRQa3Jff1zU-89KFmJfFz_2uaB_zfkSyuhhKFRQWiVwY5-xDL7MAdtVJnj32v2sIXPvkhK8p5rn551C1wVcseo9LIQeI"
     },
     "stats": [
       {
         "number": "800+",
-        "label": "Verified Vendors",
+        "label": "Vendor Terverifikasi",
         "highlight": false
       },
       {
-        "number": "12k+",
-        "label": "Happy Users",
+        "number": "12rb+",
+        "label": "Pengguna Puas",
         "highlight": false
       },
       {
         "number": "15%",
-        "label": "Average Savings on Meals",
+        "label": "Rata-rata Penghematan Makan",
         "highlight": true
       }
     ],
@@ -129,29 +130,30 @@
           "id": "feature-1",
           "icon": "auto_awesome",
           "color": "primary",
-          "title": "Auto-Meal Planner",
-          "description": "AI-optimized nutrition & budget management. Get personalized recipes based on your ingredients and wallet."
+          "title": "Perencana Makan Otomatis",
+          "description": "Manajemen nutrisi & anggaran yang dioptimalkan AI. Dapatkan resep yang dipersonalisasi berdasarkan bahan makanan dan isi dompet Anda."
         },
         {
           "id": "feature-2",
           "icon": "account_balance_wallet",
           "color": "tertiary",
-          "title": "Nutri-Wallet",
-          "description": "Track savings and spending in real-time. See exactly how much you save by choosing our smart meal recommendations."
+          "title": "Dompet Nutrisi",
+          "description": "Pantau penghematan dan pengeluaran secara real-time. Lihat dengan jelas seberapa banyak Anda menghemat dengan memilih rekomendasi makan cerdas kami."
         },
         {
           "id": "feature-3",
           "icon": "verified",
           "color": "secondary",
-          "title": "Verified Vendors",
-          "description": "Curated healthy food partners near you. All ingredients and vendors are strictly vetted for nutrition and hygiene."
+          "title": "Vendor Terverifikasi",
+          "description": "Mitra makanan sehat pilihan di dekat Anda. Semua bahan makanan dan vendor diperiksa ketat untuk memastikan nutrisi dan kebersihannya."
         }
       ]
     },
     "vendorCta": {
-      "title": "Join as a Healthy Partner.",
-      "description": "Grow your business with MEALIT. Reach thousands of health-conscious customers searching for high-quality, budget-friendly meals.",
+      "title": "Bergabung sebagai Mitra Sehat.",
+      "description": "Kembangkan bisnis Anda bersama MEALIT. Jangkau ribuan pelanggan sadar kesehatan yang mencari makanan berkualitas dan ramah kantong.",
       "ctaText": "Daftar sebagai Vendor",
+      "ctaHref": "https://meal-it-id.vercel.app/vendor/login",
       "images": [
         "https://lh3.googleusercontent.com/aida-public/AB6AXuDItUSEnmDu8SJkb5w4t-DfegiD9_mdwv-DBFQKPDT1VcYbcOnIUas_QD0o3derrY7iS-oMN-bBLoTi8vN8X6EkhwF01dADy7nqhk5IGwY_8COJfO-XatoczQ-WDY0Ebsk93KbvoPh0pHh6vIqCkcOrCYmLI2OfbPB5bz75lbkNmeZ9Mno2tfsvROP-EqdUVabkzxxuxg-csrgl2JiYAAasBi8Vx6iQ3vTfDNENJC_rt0BTMzr_dJVP1rEqqs3w4djy9h-8FyyZAjc",
         "https://lh3.googleusercontent.com/aida-public/AB6AXuBiNhzgZLg_K_4hQOgjTUEsG2jpu3eHl6r0IFg4h37fBCtAR-gj6UC23YFW159OWFwRF7cO4JcbKpU7m-X1nUU4r-XXbScQCWYjwBCW0gFT2SVoXqHIBoUn9BVCz39fIZLgrjrlz9Mel8w5UHYN-0NZbPlprAyebCgusX1vsHiA-RhnW8ul2mHjM9DPocSa26CTQGm5qy-PyjdNLp9-2FvrNO5JmSZ8U71CU8Vps1WjInAwJ5ScWU95aWaJb5u-K86YhOSotUAFRwQ"
@@ -160,82 +162,82 @@
   },
   "about": {
     "hero": {
-      "badge": "Our Mission",
-      "title": "Smart Planning for ",
-      "accentTitle": "Healthy Living",
-      "description": "We’re redefining how you eat by bridging the gap between nutritional excellence and financial intelligence.",
+      "badge": "Misi Kami",
+      "title": "Perencanaan Cerdas untuk ",
+      "accentTitle": "Hidup Sehat",
+      "description": "Kami mendefinisikan ulang cara Anda makan dengan menjembatani keselarasan antara nutrisi yang luar biasa dan pengelolaan keuangan yang cerdas.",
       "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAdPz1UKzWnGO_v5RRquuts4SAW2J3lpVhBlUQOXY2IeeXWkHLE7hv1di5xlGVOIyEfrJZ9Gu1NyevNafGJEygvitW2_zq_KqccRg4fQitNrRDXEfrnmfHnrdLlUsszgBbsp8BC_SC7aCxNBnA9s9Xt_HeXTNQYDMgazUEacYA4XxkBLXiKTyEtufmeFrNx3KPxXevcThYH6J8Y9tHioZ-t_5xOtIn4ZqgX2lBdTi_0PGEnQnuPCkROTv2XyPiCwzK5CV6N1bv4suM",
-      "ctaText": "Explore The Planner",
-      "secondaryCtaText": "Learn More"
+      "ctaText": "Jelajahi Perencana Makan",
+      "secondaryCtaText": "Pelajari Lebih Lanjut"
     },
     "story": {
-      "title": "Our Story",
+      "title": "Kisah Kami",
       "paragraphs": [
-        "MEALIT was born in a cramped studio apartment where a student and a busy tech professional realized they were spending too much on takeout and losing track of their health goals.",
-        "The challenge wasn't just finding recipes—it was finding the *right* recipes that fit a strict budget without compromising on the nutrients needed for a demanding lifestyle. We built MEALIT to automate the stress of 'What's for dinner?' while keeping your wallet full."
+        "MEALIT lahir di sebuah apartemen studio sempit saat seorang mahasiswa dan seorang profesional teknologi yang sibuk menyadari bahwa mereka menghabiskan terlalu banyak uang untuk membeli makanan luar dan mulai kehilangan arah dari tujuan kesehatan mereka.",
+        "Tantangannya bukan sekadar mencari resep—melainkan menemukan resep yang tepat yang sesuai dengan anggaran ketat tanpa mengorbankan nutrisi yang dibutuhkan untuk gaya hidup yang dinamis. Kami membangun MEALIT untuk mengotomatiskan kebingungan dalam menjawab 'Makan malam apa hari ini?' sekaligus menjaga dompet Anda tetap tebal."
       ],
       "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCufpj0XBO7W0zzQpteEugJD3xcoNghM6-guIC-w1aVlEiTUW2D9OgebbeLfGSZTTc98-S6CD1ZuPESpnDHjWQJzm8gKUZM56feVKi0hmmT3iKlJledCqKXZ3JyIFdw_gxknCV_EOTCxNqMgS9OQojdWa9W6RMLm82_dF_DuQ8XTOg3vDR1hW3K7igKVueBQZKwAfk9kDEn2xVk8GULqCUX-beNQPRIascVaX8lJaG1JUx8dcOL3qxdtuiE8wuJJxQRNXCA0K9f_Ek"
     },
     "values": {
-      "title": "Our Core Values",
-      "subtitle": "The principles that guide every recipe and budget tool we build.",
+      "title": "Nilai-Nilai Utama Kami",
+      "subtitle": "Prinsip-prinsip yang memandu setiap resep dan alat pengelola anggaran yang kami buat.",
       "list": [
         {
-          "title": "Healthy",
-          "description": "Nutrient-dense options for peak performance.",
+          "title": "Sehat",
+          "description": "Pilihan padat nutrisi untuk performa terbaik Anda.",
           "icon": "eco",
           "color": "primary"
         },
         {
-          "title": "Affordable",
-          "description": "Smart shopping that respects your budget.",
+          "title": "Terjangkau",
+          "description": "Belanja cerdas yang ramah bagi anggaran Anda.",
           "icon": "savings",
           "color": "secondary"
         },
         {
-          "title": "Transparent",
-          "description": "Clear nutritional data and pricing info.",
+          "title": "Transparan",
+          "description": "Data nutrisi dan informasi harga yang jelas.",
           "icon": "visibility",
           "color": "tertiary"
         },
         {
-          "title": "Smart",
-          "description": "AI-driven planning for a better kitchen.",
+          "title": "Cerdas",
+          "description": "Perencanaan berbasis AI untuk dapur yang lebih baik.",
           "icon": "psychology",
           "color": "primary-fixed"
         }
       ]
     },
     "impact": {
-      "title": "Our Impact",
-      "description": "We’re proud to empower thousands of students and professionals across the globe.",
+      "title": "Dampak Kami",
+      "description": "Kami bangga dapat memberdayakan ribuan mahasiswa dan profesional di seluruh penjuru negeri.",
       "stats": [
         {
           "value": "250k+",
-          "label": "Meals Planned"
+          "label": "Makanan Direncanakan"
         },
         {
           "value": "Rp. 1.2 Juta",
-          "label": "Saved by Users"
+          "label": "Dihemat oleh Pengguna"
         },
         {
           "value": "85%",
-          "label": "Health Goal Success"
+          "label": "Target Kesehatan Tercapai"
         },
         {
           "value": "15k",
-          "label": "Active Chefs"
+          "label": "Pengguna Aktif"
         }
       ],
       "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCRc7dZKvCX1GQMJoYQezV-AFGkW4JfvtpOOKisXlpTxHv7jIUaHyeZgc3YRGVlHCKk00xaJK8OyNlSbZ2RSV_Ek6xzz6sQMUhAQQzIguVEI__A-ST7Kk0pJ-nUCcIrKizxUmljattL34-vTw7tCMDZRrz_e0DYM8qn0l5KhFFMYaWTtZ9wX9YCtG6FiliNzFfppgaLvyPv8HecANC2q76SHOvqwOFgFGyMW0L5IbRY0tmepYhob3tFS9mbHZ4y0_-Iavv90rrkxdk"
     },
     "team": {
-      "title": "The Brains Behind the Bowl",
-      "subtitle": "A dedicated team of nutritionists, engineers, and budget gurus.",
+      "title": "Otak di Balik Mangkok",
+      "subtitle": "Tim berdedikasi yang terdiri dari ahli gizi, insinyur, dan pakar anggaran.",
       "members": [
         {
           "name": "Derrick M Hanif",
-          "role": "CEO & Founder",
+          "role": "CEO & Pendiri",
           "image": "https://krs.umm.ac.id/Poto/2024/202410370110383.JPG"
         },
         {
@@ -251,11 +253,11 @@
       ]
     },
     "cta": {
-      "title": "Ready to eat smarter?",
-      "description": "Join 15,000+ users who are saving time, money, and hitting their health goals with MEALIT.",
-      "ctaText": "Start Free Trial",
-      "secondaryCtaText": "View Pricing",
-      "disclaimer": "No credit card required to start."
+      "title": "Siap untuk makan lebih cerdas?",
+      "description": "Bergabunglah dengan 15.000+ pengguna yang menghemat waktu, uang, dan mencapai target kesehatan mereka bersama MEALIT.",
+      "ctaText": "Mulai Uji Coba Gratis",
+      "secondaryCtaText": "Lihat Harga",
+      "disclaimer": "Tidak memerlukan kartu kredit untuk memulai."
     }
   },
   "faq": {
@@ -300,7 +302,7 @@
         "id": 3,
         "category": "vendor",
         "question": "Bagaimana cara mendaftar sebagai Vendor Partner di MEALIT?",
-        "answer": "Anda dapat menekan tombol 'Daftar sebagai Vendor' di halaman utama atau halaman About Us. Cukup isi profil bisnis kuliner Anda, sertifikasi kesehatan (jika ada), dan daftar menu. Tim kurasi kami akan memverifikasi warung/katering Anda dalam waktu 1-3 hari kerja."
+        "answer": "Anda dapat menekan tombol 'Daftar sebagai Vendor' di halaman utama atau halaman Tentang Kami. Cukup isi profil bisnis kuliner Anda, sertifikasi kesehatan (jika ada), dan daftar menu. Tim kurasi kami akan memverifikasi warung/katering Anda dalam waktu 1-3 hari kerja."
       },
       {
         "id": 4,

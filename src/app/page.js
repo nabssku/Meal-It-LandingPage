@@ -24,7 +24,10 @@ export default function Home() {
               {hero.description}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
-              <RippleButton className="bg-primary text-white px-8 py-4 rounded-full text-sm font-bold soft-shadow hover:brightness-110">
+              <RippleButton
+                onClick={() => window.location.href = hero.ctaHref}
+                className="bg-primary text-white px-8 py-4 rounded-full text-sm font-bold soft-shadow hover:brightness-110"
+              >
                 {hero.ctaText}
               </RippleButton>
               <RippleButton className="bg-surface-container-lowest border border-outline-variant text-on-surface px-8 py-4 rounded-full text-sm font-bold hover:bg-surface-container-low">
@@ -38,7 +41,7 @@ export default function Home() {
             <div className="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] bg-primary/5 rounded-full blur-3xl"></div>
             <div className="bg-surface-container-lowest p-4 rounded-2xl soft-shadow border border-surface-container-high transform lg:rotate-2 max-w-[500px] w-full animate-float">
               <img
-                alt="MEALIT Dashboard Preview"
+                alt="Pratinjau Dasbor MEALIT"
                 className="rounded-xl w-full h-auto object-cover aspect-[4/3]"
                 src={hero.image}
               />
@@ -126,7 +129,10 @@ export default function Home() {
                   {vendorCta.description}
                 </p>
                 <div className="pt-4">
-                  <RippleButton className="bg-primary text-white hover:bg-primary/95 px-8 py-4 rounded-full text-sm font-bold soft-shadow">
+                  <RippleButton
+                    onClick={() => window.location.href = vendorCta.ctaHref}
+                    className="bg-primary text-white hover:bg-primary/95 px-8 py-4 rounded-full text-sm font-bold soft-shadow"
+                  >
                     {vendorCta.ctaText}
                   </RippleButton>
                 </div>
@@ -135,7 +141,7 @@ export default function Home() {
                 {vendorCta.images.map((imgUrl, idx) => (
                   <img
                     key={idx}
-                    alt={`Vendor Partner ${idx + 1}`}
+                    alt={`Mitra Vendor ${idx + 1}`}
                     className={`rounded-2xl w-full h-48 object-cover shadow-md ${
                       idx === 1 ? "mt-8" : ""
                     }`}

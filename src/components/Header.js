@@ -63,12 +63,6 @@ export default function Header() {
         {/* Desktop Actions */}
         <div className="hidden md:flex items-center gap-4">
           <Link
-            href={actions.loginHref}
-            className="inline-block text-sm font-bold text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-200"
-          >
-            {actions.loginText}
-          </Link>
-          <Link
             href={actions.ctaHref}
             className="inline-block bg-primary text-white hover:bg-primary/90 px-6 py-2 rounded-full text-sm font-bold soft-shadow transition-all active:scale-95 duration-200 text-center"
           >
@@ -107,13 +101,6 @@ export default function Header() {
             );
           })}
           <div className="flex flex-col gap-3 pt-4">
-            <Link
-              href={actions.loginHref}
-              onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center py-3 text-base font-bold text-on-surface-variant hover:text-primary transition-colors rounded-xl border border-outline-variant/30 active:scale-95 duration-200"
-            >
-              {actions.loginText}
-            </Link>
             <Link
               href={actions.ctaHref}
               onClick={() => setMobileMenuOpen(false)}

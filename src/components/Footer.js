@@ -22,7 +22,7 @@ export default function Footer() {
           {/* Product Links */}
           <div>
             <h5 className="text-sm font-bold text-on-surface mb-4 uppercase tracking-wider">
-              Product
+              Produk
             </h5>
             <ul className="space-y-2">
               {productLinks.map((link) => (
@@ -38,7 +38,7 @@ export default function Footer() {
           {/* Company Links */}
           <div>
             <h5 className="text-sm font-bold text-on-surface mb-4 uppercase tracking-wider">
-              Company
+              Perusahaan
             </h5>
             <ul className="space-y-2">
               {companyLinks.map((link) => (
@@ -54,7 +54,7 @@ export default function Footer() {
           {/* Social Icons */}
           <div>
             <h5 className="text-sm font-bold text-on-surface mb-4 uppercase tracking-wider">
-              Social
+              Media Sosial
             </h5>
             <div className="flex gap-3">
               {socials.map((soc, idx) => (
@@ -73,7 +73,7 @@ export default function Footer() {
         {/* Bottom copyright */}
         <div className="pt-8 border-t border-surface-container-high flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-on-surface-variant opacity-70">
-            © {new Date().getFullYear()} {logoText}. All rights reserved.
+            © {new Date().getFullYear()} {logoText}. Hak cipta dilindungi undang-undang.
           </p>
           <div className="flex gap-6">
             {legalLinks.map((link) => (

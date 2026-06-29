@@ -3,8 +3,18 @@ import RippleButton from "@/components/RippleButton";
 import siteData from "@/data/siteData.json";
 
 export const metadata = {
-  title: "About Us | MEALIT",
-  description: "Learn about the story, values, impact, and the passionate team of nutritionists and developers behind MEALIT.",
+  title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+  description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
+  openGraph: {
+    title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+    description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | MEALIT - Makan Sehat, Budget Tetap Irit",
+    description: "Temui tim di balik MEALIT, pelajari nilai-nilai utama kami, kisah perjalanan kami, dan dampak positif yang kami bawa untuk membantu Anda makan sehat dengan budget irit.",
+  }
 };
 
 export default function About() {

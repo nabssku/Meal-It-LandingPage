@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🥗 MEALIT Landing Page — Makan Sehat, Budget Tetap Irit
 
-## Getting Started
+[![Framework - Next.js](https://img.shields.io/badge/Framework-Next.js%2016-black?style=for-the-badge&logo=nextdotjs)](https://nextjs.org/)
+[![Styling - TailwindCSS](https://img.shields.io/badge/Styling-Tailwind%20v4-38bdf8?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
+[![Deployment - Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/)
+[![SEO - Optimized](https://img.shields.io/badge/SEO-Optimized-green?style=for-the-badge&logo=google)](https://search.google.com/)
 
-First, run the development server:
+MEALIT adalah landing page modern dan responsif yang dirancang untuk asisten perencanaan makan cerdas (*Smart Meal Assistant*). Memadukan AI Planner, pelacakan anggaran (*Nutri-Wallet*), dan vendor makanan sehat terverifikasi, aplikasi ini membantu profesional sibuk dan mahasiswa untuk menjaga pola makan bernutrisi tanpa menguras dompet.
+
+---
+
+## ✨ Fitur Utama
+
+- **🚀 Integrasi Web Aplikasi**: Tombol **Log In** & **Get Started** pada navigasi langsung terintegrasi secara dinamis dengan web app utama di [meal-it-id.vercel.app](https://meal-it-id.vercel.app).
+- **🌿 Desain Modern & Premium**: Estetika modern menggunakan Google Fonts **Plus Jakarta Sans**, warna bertema alam (*emerald, forest greens*), transisi mulus, dan kartu interaktif dengan efek *glow*.
+- **📱 Responsif & Adaptif**: Navigasi laci seluler (*mobile drawer*) yang dioptimalkan untuk performa layar sentuh yang mulus.
+- **✨ Smooth Scrolling**: Pengalaman navigasi web yang elegan dan mulus dengan integrasi **Lenis Smooth Scroll**.
+- **📋 FAQ Interaktif**: Halaman FAQ dinamis dengan fitur **pencarian instan** dan filter berbasis kategori.
+- **⚙️ Konfigurasi Berbasis Data**: Seluruh konten dikelola secara terpusat melalui file JSON `src/data/siteData.json` untuk kemudahan pemeliharaan dan lokalisasi konten.
+
+---
+
+## 🔍 Optimasi SEO & Skema Struktur Data
+
+Landing page ini telah dikonfigurasi penuh dengan praktik terbaik SEO modern:
+
+*   **Meta Tags Komprehensif**: Kustomisasi judul halaman, deskripsi deskriptif, kata kunci, dan kepemilikan author.
+*   **OpenGraph & Twitter Cards**: Tampilan berbagi sosial yang menarik dengan gambar pratinjau (*preview image*) berukuran 1200x630px untuk WhatsApp, LinkedIn, Slack, Telegram, dan Twitter.
+*   **Canonical Links**: Pencegahan duplikasi konten dengan tag `alternates.canonical` yang merujuk pada alamat situs utama secara dinamis.
+*   **JSON-LD Structured Data**:
+    *   **Organization Schema**: Membantu Google mengidentifikasi profil brand MEALIT dan link resminya.
+    *   **WebSite Schema**: Mengaktifkan kotak pencarian tautan situs (*Sitelinks Searchbox*) langsung di halaman pencarian Google.
+    *   **FAQPage Schema**: Menampilkan akordeon FAQ secara kaya (*Rich Snippets*) langsung pada hasil pencarian Google (SERP).
+*   **Semantic HTML5 & Accessibility**: Struktur heading yang rapi (menggunakan single `<h1>` per halaman) dan tag semantik (`<header>`, `<main>`, `<section>`, `<footer>`).
+
+---
+
+## 🛠️ Tech Stack & Dependencies
+
+*   **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+*   **Bahasa**: JavaScript (React 19)
+*   **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+*   **Scroll Engine**: [Lenis Scroll v1.3](https://github.com/darkroomengineering/lenis)
+*   **Iconography**: Google Material Symbols Outlined
+
+---
+
+## 📂 Struktur Proyek
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+├── public/                  # Aset statis & ikon
+├── src/
+│   ├── app/
+│   │   ├── about/           # Halaman About Us (Server Component dengan SEO Metadata)
+│   │   ├── faq/             # Halaman FAQ (Server-injected FAQPage JSON-LD Schema)
+│   │   ├── globals.css      # Desain sistem CSS utama
+│   │   ├── layout.js        # Layout utama (Organization & WebSite JSON-LD Schema)
+│   │   └── page.js          # Halaman Utama / Landing Page
+│   ├── components/
+│   │   ├── Header.js        # Navigasi utama dengan link dinamis ke Web App
+│   │   ├── Footer.js        # Footer dengan tautan produk dan legalitas
+│   │   ├── RippleButton.js  # Tombol interaktif dengan efek riak air
+│   │   └── LenisProvider.js # Inisialisasi Smooth Scroll
+│   └── data/
+│       └── siteData.json    # File konfigurasi konten landing page global
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ⚙️ Cara Memulai (Local Development)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. Kloning Repositori & Masuk ke Direktori
+```bash
+git clone https://github.com/username/Meal-It-Landingpage.git
+cd Meal-It-Landingpage
+```
 
-## Learn More
+### 2. Instal Dependensi
+```bash
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 3. Jalankan Development Server
+```bash
+npm run dev
+```
+Buka [http://localhost:3000](http://localhost:3000) pada browser Anda untuk melihat hasilnya.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 4. Build untuk Produksi
+```bash
+npm run build
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🤝 Kontributor
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*   **Derrick M Hanif** — CEO & Founder
+*   **Salsabila Ayu Azhara** — Head of Product & UI/UX
+*   **Nabil Sahsada Suratno** — Lead Developer

@@ -54,7 +54,7 @@ const organizationSchema = {
   "url": siteMeta.siteUrl,
   "logo": "https://lh3.googleusercontent.com/aida-public/AB6AXuCrOTXC1Wqpulzu51mTQYYtL7pOC7cpNsjZiCDdV8jNJMnPBVzCp-0oAxrRDnw01rG5Y7L6wmvzgR2SJGKUWUGgPno_kbqTS0f3kq1hz5wrRS4PLOnsEL0Sn1I4-8a5qfA_nt-xDBbLo7dc00NvXku155MxrQ-UNeNyO0Q4Et9sRT0u3M7MRQa3Jff1zU-89KFmJfFz_2uaB_zfkSyuhhKFRQWiVwY5-xDL7MAdtVJnj32v2sIXPvkhK8p5rn551C1wVcseo9LIQeI",
   "sameAs": [
-    "https://meal-it-id.vercel.app"
+    "https://mealit-apps.kodelokal.store"
   ],
   "contactPoint": {
     "@type": "ContactPoint",

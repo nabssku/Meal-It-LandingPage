@@ -13,7 +13,7 @@
         "indonesia"
       ],
       "author": "Tim MEALIT",
-      "siteUrl": "https://mealit.id"
+      "siteUrl": "https://mealit.kodelokal.store"
     },
     "header": {
       "logoText": "MEALIT",
@@ -33,9 +33,9 @@
       ],
       "actions": {
         "loginText": "Log In",
-        "loginHref": "https://meal-it-id.vercel.app",
+        "loginHref": "https://mealit-apps.kodelokal.store",
         "ctaText": "Mulai Sekarang",
-        "ctaHref": "https://meal-it-id.vercel.app"
+        "ctaHref": "https://mealit-apps.kodelokal.store"
       }
     },
     "footer": {
@@ -101,7 +101,7 @@
       "accentTitle": "Budget Tetap Irit",
       "description": "Perencanaan makan cerdas untuk profesional sibuk dan mahasiswa. Optimalkan nutrisi dan anggaran Anda dengan perencana bertenaga AI kami.",
       "ctaText": "Mulai Sekarang",
-      "ctaHref": "https://meal-it-id.vercel.app",
+      "ctaHref": "https://mealit-apps.kodelokal.store",
       "secondaryCtaText": "Pelajari Lebih Lanjut",
       "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCrOTXC1Wqpulzu51mTQYYtL7pOC7cpNsjZiCDdV8jNJMnPBVzCp-0oAxrRDnw01rG5Y7L6wmvzgR2SJGKUWUGgPno_kbqTS0f3kq1hz5wrRS4PLOnsEL0Sn1I4-8a5qfA_nt-xDBbLo7dc00NvXku155MxrQ-UNeNyO0Q4Et9sRT0u3M7MRQa3Jff1zU-89KFmJfFz_2uaB_zfkSyuhhKFRQWiVwY5-xDL7MAdtVJnj32v2sIXPvkhK8p5rn551C1wVcseo9LIQeI"
     },
@@ -153,7 +153,7 @@
       "title": "Bergabung sebagai Mitra Sehat.",
       "description": "Kembangkan bisnis Anda bersama MEALIT. Jangkau ribuan pelanggan sadar kesehatan yang mencari makanan berkualitas dan ramah kantong.",
       "ctaText": "Daftar sebagai Vendor",
-      "ctaHref": "https://meal-it-id.vercel.app/vendor/login",
+      "ctaHref": "https://mealit-apps.kodelokal.store/vendor/login",
       "images": [
         "https://lh3.googleusercontent.com/aida-public/AB6AXuDItUSEnmDu8SJkb5w4t-DfegiD9_mdwv-DBFQKPDT1VcYbcOnIUas_QD0o3derrY7iS-oMN-bBLoTi8vN8X6EkhwF01dADy7nqhk5IGwY_8COJfO-XatoczQ-WDY0Ebsk93KbvoPh0pHh6vIqCkcOrCYmLI2OfbPB5bz75lbkNmeZ9Mno2tfsvROP-EqdUVabkzxxuxg-csrgl2JiYAAasBi8Vx6iQ3vTfDNENJC_rt0BTMzr_dJVP1rEqqs3w4djy9h-8FyyZAjc",
         "https://lh3.googleusercontent.com/aida-public/AB6AXuBiNhzgZLg_K_4hQOgjTUEsG2jpu3eHl6r0IFg4h37fBCtAR-gj6UC23YFW159OWFwRF7cO4JcbKpU7m-X1nUU4r-XXbScQCWYjwBCW0gFT2SVoXqHIBoUn9BVCz39fIZLgrjrlz9Mel8w5UHYN-0NZbPlprAyebCgusX1vsHiA-RhnW8ul2mHjM9DPocSa26CTQGm5qy-PyjdNLp9-2FvrNO5JmSZ8U71CU8Vps1WjInAwJ5ScWU95aWaJb5u-K86YhOSotUAFRwQ"
